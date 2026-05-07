@@ -35,7 +35,7 @@ Input the shortcut, a space, and the token into the address bar (e.g., `h gg`).
 
 ## Add Redirects
 
-- Add a new line to [line.txt](data/line.txt) using the following format:
+- Add a new line to [list.txt](data/list.txt) using the following format:
     ```
     <token> <url>
     ```
