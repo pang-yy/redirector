@@ -1,0 +1,3 @@
+p https://photo.home.arpa
+n https://note.home.arpa
+auth https://auth.home.arpa

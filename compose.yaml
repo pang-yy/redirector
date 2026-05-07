@@ -1,0 +1,14 @@
+services:
+  redirector:
+    user: 1000:1000
+    image: redirector:latest
+    container_name: redirector
+    restart: "unless-stopped"
+    volumes:
+      - ./data:/data
+    networks:
+      - caddy
+
+networks:
+  caddy:
+    external: true
