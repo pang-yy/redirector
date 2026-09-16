@@ -20,7 +20,7 @@
     ```bash
     docker compose up -d
     ```
-    - *Note: If not using a reverse proxy, map a port to `10000` in `compose.yaml.`*
+    - *Note: If not using a reverse proxy, map a port to `10000` in `compose.yaml`.*
 
 ## Browser Settings
 
@@ -34,6 +34,8 @@ Set up a custom search engine to enable redirects:
 Input the shortcut, a space, and the token into the address bar (e.g., `h gg`).
 
 ## Add Redirects
+
+New entry will pick up automatically by [watcher.go](watcher.go).
 
 - Add a new line to [list.txt](data/list.txt) using the following format:
     ```
